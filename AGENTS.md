@@ -27,6 +27,7 @@ Estas pautas son independientes de la herramienta: aplican a Codex, Claude Code,
 
 ## Contenido y diseño
 
+- Todo texto para personas sigue `docs/redaccion.md`: interfaces, páginas, blog y redes.
 - Idioma principal: español rioplatense.
 - Mantener hero y footer oscuros; el cuerpo del sitio se desarrolla sobre blanco, salvo bloques intencionalmente oscuros.
 - Respetar la identidad disponible en `docs/base/01-brand-identity.md`.
